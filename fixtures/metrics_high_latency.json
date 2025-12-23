@@ -1,0 +1,103 @@
+{
+  "payments-api": {
+    "timestamp": "2024-01-15T10:30:00Z",
+    "window": "15m",
+    "latency": {
+      "p50_ms": 45,
+      "p95_ms": 180,
+      "p99_ms": 850,
+      "p99_baseline_ms": 200
+    },
+    "throughput": {
+      "requests_per_second": 1250,
+      "baseline_rps": 1400
+    },
+    "errors": {
+      "error_rate_percent": 2.3,
+      "baseline_error_rate_percent": 0.5,
+      "timeout_count": 145,
+      "5xx_count": 89
+    },
+    "resources": {
+      "cpu_percent": 78,
+      "memory_percent": 65,
+      "db_connection_pool_used": 48,
+      "db_connection_pool_max": 50,
+      "db_query_time_avg_ms": 120
+    },
+    "dependencies": {
+      "postgres-primary": {
+        "latency_ms": 85,
+        "error_rate_percent": 0.1
+      },
+      "redis-cache": {
+        "latency_ms": 2,
+        "hit_rate_percent": 92
+      },
+      "kafka-events": {
+        "lag": 1250,
+        "publish_latency_ms": 15
+      }
+    },
+    "queue": {
+      "depth": 3400,
+      "baseline_depth": 500,
+      "processing_rate_per_sec": 120
+    }
+  },
+  "orders-api": {
+    "timestamp": "2024-01-15T10:30:00Z",
+    "window": "15m",
+    "latency": {
+      "p50_ms": 30,
+      "p95_ms": 80,
+      "p99_ms": 150,
+      "p99_baseline_ms": 120
+    },
+    "throughput": {
+      "requests_per_second": 800,
+      "baseline_rps": 850
+    },
+    "errors": {
+      "error_rate_percent": 0.3,
+      "baseline_error_rate_percent": 0.2,
+      "timeout_count": 5,
+      "5xx_count": 12
+    },
+    "resources": {
+      "cpu_percent": 45,
+      "memory_percent": 52,
+      "db_connection_pool_used": 20,
+      "db_connection_pool_max": 50,
+      "db_query_time_avg_ms": 25
+    }
+  },
+  "users-api": {
+    "timestamp": "2024-01-15T10:30:00Z",
+    "window": "15m",
+    "latency": {
+      "p50_ms": 15,
+      "p95_ms": 45,
+      "p99_ms": 90,
+      "p99_baseline_ms": 80
+    },
+    "throughput": {
+      "requests_per_second": 2000,
+      "baseline_rps": 2100
+    },
+    "errors": {
+      "error_rate_percent": 0.1,
+      "baseline_error_rate_percent": 0.1,
+      "timeout_count": 2,
+      "5xx_count": 3
+    },
+    "resources": {
+      "cpu_percent": 35,
+      "memory_percent": 40,
+      "db_connection_pool_used": 15,
+      "db_connection_pool_max": 50,
+      "db_query_time_avg_ms": 10
+    }
+  }
+}
+

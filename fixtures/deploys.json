@@ -1,0 +1,90 @@
+{
+  "payments-api": [
+    {
+      "id": "deploy-pay-001",
+      "version": "v2.4.1",
+      "timestamp": "2024-01-15T10:15:00Z",
+      "author": "alice@example.com",
+      "commit": "a1b2c3d",
+      "message": "feat: add retry logic for payment processing",
+      "status": "completed",
+      "rollback_available": true,
+      "changes": [
+        "src/services/payment_processor.py",
+        "src/config/retry_config.yaml"
+      ]
+    },
+    {
+      "id": "deploy-pay-002",
+      "version": "v2.4.0",
+      "timestamp": "2024-01-14T16:30:00Z",
+      "author": "bob@example.com",
+      "commit": "d4e5f6g",
+      "message": "chore: update database connection pool settings",
+      "status": "completed",
+      "rollback_available": true,
+      "changes": [
+        "src/config/database.yaml"
+      ]
+    },
+    {
+      "id": "deploy-pay-003",
+      "version": "v2.3.9",
+      "timestamp": "2024-01-13T11:00:00Z",
+      "author": "carol@example.com",
+      "commit": "h7i8j9k",
+      "message": "fix: handle edge case in refund calculation",
+      "status": "completed",
+      "rollback_available": true,
+      "changes": [
+        "src/services/refund_service.py",
+        "tests/test_refund.py"
+      ]
+    }
+  ],
+  "orders-api": [
+    {
+      "id": "deploy-ord-001",
+      "version": "v3.1.0",
+      "timestamp": "2024-01-15T09:00:00Z",
+      "author": "dave@example.com",
+      "commit": "l0m1n2o",
+      "message": "feat: add bulk order processing endpoint",
+      "status": "completed",
+      "rollback_available": true,
+      "changes": [
+        "src/routes/orders.py",
+        "src/services/bulk_processor.py"
+      ]
+    },
+    {
+      "id": "deploy-ord-002",
+      "version": "v3.0.5",
+      "timestamp": "2024-01-12T14:00:00Z",
+      "author": "eve@example.com",
+      "commit": "p3q4r5s",
+      "message": "perf: optimize order lookup queries",
+      "status": "completed",
+      "rollback_available": true,
+      "changes": [
+        "src/repositories/order_repository.py"
+      ]
+    }
+  ],
+  "users-api": [
+    {
+      "id": "deploy-usr-001",
+      "version": "v1.8.2",
+      "timestamp": "2024-01-14T10:00:00Z",
+      "author": "frank@example.com",
+      "commit": "t6u7v8w",
+      "message": "fix: correct email validation regex",
+      "status": "completed",
+      "rollback_available": true,
+      "changes": [
+        "src/validators/user_validator.py"
+      ]
+    }
+  ]
+}
+
